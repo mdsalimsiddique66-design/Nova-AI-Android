@@ -1,0 +1,6 @@
+{
+  "name": "Nova AI",
+  "description": "Nova AI — Your Intelligent AI Companion. Futuristic dark navy, electric blue, and purple multilingual Android AI chatbot powered by Google Gemini via Firebase AI Logic and App Check, with local Guest Mode and optional Google Sign-In cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

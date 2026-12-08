@@ -1,0 +1,172 @@
+<resources>
+    <string name="app_name">Nova AI</string>
+    <string name="app_tagline">Your Intelligent AI Companion</string>
+    <string name="continue_as_guest">Continue as Guest</string>
+    <string name="sign_in_with_google">Continue with Google</string>
+    <string name="sign_in_subtitle">Start chatting instantly as a guest on your device, or sign in with Google to sync history across devices.</string>
+    <string name="auth_divider_or">or sync across devices</string>
+    <string name="welcome_title">Hello! I\'m Nova AI</string>
+    <string name="welcome_subtitle">Ask anything in any language — Bengali, English, Hindi, Arabic, Spanish, French, Chinese, Japanese, and more. I reply in your language.</string>
+    <string name="input_placeholder">Ask Nova AI in any language…</string>
+
+    <!-- Primary 5-tab navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Chat & History -->
+    <string name="new_chat">New Chat</string>
+    <string name="chat_history">Chat History</string>
+    <string name="pinned_chats">Pinned</string>
+    <string name="recent_chats">Recent</string>
+    <string name="no_history_title">No conversations yet</string>
+    <string name="no_history_guest_subtitle">Guest chats are saved privately on this device.</string>
+    <string name="no_history_cloud_subtitle">Start asking questions and your chats will sync securely here.</string>
+    <string name="no_search_results">No matching conversations</string>
+    <string name="search_history">Search chats…</string>
+    <string name="clear_all_history">Clear All</string>
+    <string name="clear_chat_title">Clear this chat?</string>
+    <string name="clear_chat_body">This removes all messages in the current conversation.</string>
+    <string name="clear_history_dialog_title">Clear all chat history?</string>
+    <string name="clear_history_guest_body">This permanently deletes all local guest conversations from this device.</string>
+    <string name="clear_history_cloud_body">This permanently deletes all synced conversations from your Google account.</string>
+    <string name="delete_chat_dialog_title">Delete this chat?</string>
+    <string name="delete_chat_dialog_body">This conversation and all of its messages will be permanently deleted.</string>
+    <string name="rename_chat_dialog_title">Rename chat</string>
+    <string name="rename_hint">Enter chat title</string>
+
+    <!-- Common Actions -->
+    <string name="action_pin">Pin chat</string>
+    <string name="action_unpin">Unpin chat</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied!</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_save_resend">Save</string>
+    <string name="action_regenerate">Regenerate</string>
+    <string name="action_share">Share</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_generate">Generate</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_export_pdf">Export PDF</string>
+    <string name="action_sign_out">Sign out</string>
+    <string name="action_back">Back</string>
+    <string name="edit_message_hint">Edit your message…</string>
+    <string name="edit_message_label">Edit message</string>
+    <string name="delete_message_dialog_title">Delete this message?</string>
+    <string name="delete_message_dialog_body">This message will be permanently removed from this conversation.</string>
+    <string name="error_clipboard_copy">Unable to copy text to clipboard.</string>
+    <string name="cd_edit_message">Edit message</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_message_actions">More message actions</string>
+    <string name="cd_regenerate_response">Regenerate AI response</string>
+    <string name="cd_delete_message">Delete message</string>
+
+    <!-- Status & Settings -->
+    <string name="thinking_label">Nova AI is thinking…</string>
+    <string name="loading_conversation">Loading conversation…</string>
+    <string name="fallback_label">Switching to fast model…</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="auto_speak_voice">Auto-speak voice replies</string>
+    <string name="guest_mode_label">Guest Mode</string>
+    <string name="guest_mode_subtitle">Saved locally on this device</string>
+    <string name="status_guest_ready">Gemini · Guest (Local)</string>
+    <string name="status_cloud_ready">Gemini · Cloud Synced</string>
+    <string name="security_footer">Protected by Firebase AI Logic &amp; App Check</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_shis_logo">Nova AI logo</string>
+    <string name="cd_open_drawer">Open chat history</string>
+    <string name="cd_new_chat">Start new chat</string>
+    <string name="cd_clear_chat">Clear current chat</string>
+    <string name="cd_toggle_theme">Toggle dark mode</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_generation">Stop response</string>
+    <string name="cd_copy_response">Copy AI response</string>
+    <string name="cd_share_response">Share AI response</string>
+    <string name="cd_more_options">More chat options</string>
+    <string name="cd_search_chats">Search chats</string>
+    <string name="cd_delete_chat">Delete chat</string>
+    <string name="cd_rename_chat">Rename chat</string>
+    <string name="cd_pin_chat">Pin or unpin chat</string>
+    <string name="cd_clear_history">Clear all chat history</string>
+    <string name="cd_sign_out">Sign out</string>
+    <string name="cd_scroll_bottom">Scroll to latest message</string>
+    <string name="cd_retry">Retry message</string>
+    <string name="cd_dismiss_error">Dismiss error</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_mic_toggle">Start or stop voice input</string>
+
+    <!-- Text-to-Speech (TTS) -->
+    <string name="action_listen">Listen</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="tts_preparing">Preparing voice…</string>
+    <string name="tts_speaking">Speaking</string>
+    <string name="tts_paused">Paused</string>
+    <string name="tts_install_voice">Install Voice</string>
+    <string name="tts_speed_label">Voice Speed</string>
+    <string name="tts_pitch_label">Voice Pitch</string>
+    <string name="tts_voice_label">Preferred Voice</string>
+    <string name="tts_voice_auto">Auto (Match Language)</string>
+    <string name="tts_test_voice">Test Voice</string>
+    <string name="tts_manage_voices">Download / Manage Device Voices</string>
+    <string name="tts_manage_voices_sub">Install Bengali, English &amp; other offline Android TTS packs</string>
+    <string name="tts_select_tip">Select or type text, or copy text from a message, then tap Speak.</string>
+    <string name="cd_speak_response">Read AI response aloud</string>
+    <string name="cd_pause_speech">Pause speech</string>
+    <string name="cd_resume_speech">Resume speech</string>
+    <string name="cd_stop_speech">Stop speech</string>
+    <string name="cd_speak_selected">Read selected or input text aloud</string>
+
+    <!-- Live AI Assistant & Hey Nova Wake Word -->
+    <string name="live_title">Nova Live</string>
+    <string name="live_subtitle">Real-time hands-free voice assistant</string>
+    <string name="live_button_label">Live AI</string>
+    <string name="live_status_idle">Ready · Tap to speak</string>
+    <string name="live_status_listening">Listening…</string>
+    <string name="live_status_thinking">Thinking…</string>
+    <string name="live_status_speaking">Speaking · Speak to interrupt</string>
+    <string name="live_status_muted">Microphone muted</string>
+    <string name="live_status_interrupted">Interrupted · Listening…</string>
+    <string name="live_status_reconnecting">Reconnecting…</string>
+    <string name="live_barge_in_title">Instant Voice Interrupt (Barge-in)</string>
+    <string name="live_barge_in_sub">Start speaking anytime while Nova talks to interrupt immediately</string>
+    <string name="live_end_call">End live session</string>
+    <string name="live_save_to_chat">Save to Chat</string>
+    <string name="wake_word_title">\"Hey Nova\" Wake Word</string>
+    <string name="wake_word_subtitle">Say \"Hey Nova\" to open Nova Live hands-free</string>
+    <string name="wake_word_listening_banner">Listening for \"Hey Nova\"</string>
+    <string name="wake_word_notif_channel">Hey Nova Wake Word</string>
+    <string name="wake_word_notif_title">Nova AI is listening for \"Hey Nova\"</string>
+    <string name="wake_word_notif_body">Tap to open Nova Live, or press Stop to release the microphone.</string>
+    <string name="wake_word_privacy_note">Privacy: Uses Android SpeechRecognizer with a visible indicator and persistent notification. No secret recording or continuous raw audio upload. Android 14 requires starting the microphone service while the app is open, and device battery savers may pause listening when the screen is off.</string>
+    <string name="cd_open_live">Open Nova Live voice assistant</string>
+    <string name="cd_toggle_speaker">Toggle speaker audio</string>
+    <string name="cd_toggle_mute">Mute or unmute microphone</string>
+    <string name="cd_toggle_transcript">Toggle conversation transcript</string>
+    <string name="cd_live_settings">Live voice settings</string>
+    <string name="cd_toggle_keyboard">Type a message in live session</string>
+
+    <!-- Adaptive Performance & Pagination -->
+    <string name="perf_section_title">Performance &amp; Memory</string>
+    <string name="perf_mode_label">Performance Mode</string>
+    <string name="perf_mode_note">Adapts animations, image quality, and chat pagination within standard Android OS memory limits. Never uses artificial RAM expansion.</string>
+    <string name="perf_clear_cache_title">Free Unused Memory &amp; Cache</string>
+    <string name="perf_clear_cache_action">Clean</string>
+    <string name="perf_low_ram_wake_tip">Low-memory mode active: keeping wake word off saves battery and RAM.</string>
+    <string name="load_more_chats">Load more chats</string>
+    <string name="load_earlier_messages">Load earlier messages</string>
+    <string name="error_offline_message">You appear to be offline. Check your internet connection and tap Retry.</string>
+
+    <!-- APK & Play Store Release Info -->
+    <string name="build_section_title">APK &amp; Play Store Release</string>
+    <string name="build_howto_title">Export Signed APK or AAB</string>
+    <string name="build_howto_body">Android apps cannot compile Gradle builds on-device. To generate and download a real, signed .apk (for direct testing) or .aab (for Google Play Console) without exposing signing keys, open the AI Studio Settings menu and select Generate APK / AAB, or export the project as a ZIP / GitHub repo and run Gradle assembleRelease or bundleRelease.</string>
+</resources>
